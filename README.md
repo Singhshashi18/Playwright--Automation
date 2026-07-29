@@ -24,7 +24,7 @@ Recommended ramp-up:
 | 2 | `dry_run: true` still | Keep doing manual comments. Get to ~50 comment karma. |
 | 3+ | `dry_run: false`, `daily_cap: 1-2` | Let the bot post 1-2 comments per day. Watch for shadowbans. |
 | Later | Add a product link (separate change) | Only after the account is established. |
-
+ 
 To check if you've been shadowbanned, log out and visit your profile from an incognito window. If your comments are missing → shadowbanned.
 
 ---
