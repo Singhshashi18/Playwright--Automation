@@ -18,7 +18,7 @@ Reddit aggressively detects bots and self-promotion. **Brand new accounts that d
 
 Recommended ramp-up:
 
-| Week | What the bot does | What you do |
+| Week | What the bot does | What you do | 
 |---|---|---| 
 | 1 | `dry_run: true` - only drafts, never posts | You manually post 2-3 genuine comments per day from the account. Build karma. |
 | 2 | `dry_run: true` still | Keep doing manual comments. Get to ~50 comment karma. |
