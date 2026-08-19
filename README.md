@@ -10,7 +10,7 @@ A browser-automation bot that:
 
 **No product links are inserted in the current version.** That's intentional - we're building reputation first.
 
----
+--- 
 
 ## ⚠️ Read this before you do anything
 
