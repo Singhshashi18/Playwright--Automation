@@ -94,7 +94,7 @@ python -m src.main
 
 What you should see:
 
-1. A Chromium window opens.
+1. A Chromium window opens. 
 2. Bot navigates to `reddit.com/login` and types your credentials.
 3. **If a captcha appears, solve it yourself in the window.** The bot will wait up to 2 minutes.
 4. Once logged in, the bot loads each subreddit's JSON, picks candidate posts, sends them to OpenAI, and prints draft comments to the terminal.
